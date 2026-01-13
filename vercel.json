@@ -1,7 +1,3 @@
 {
-  "functions": {
-    "api/convert.js": {
-      "runtime": "nodejs20.x"
-    }
-  }
+
 }
